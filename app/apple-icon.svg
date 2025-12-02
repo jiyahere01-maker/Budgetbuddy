@@ -1,0 +1,10 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="180" height="180" fill="#3B82F6" rx="40"/>
+  
+  <!-- Outer circle -->
+  <circle cx="90" cy="90" r="65" stroke="white" stroke-width="8" fill="none"/>
+  
+  <!-- Dollar sign -->
+  <path d="M90 40 L90 140 M65 55 C65 55 65 50 75 50 L105 50 C115 50 115 55 115 60 C115 65 115 70 105 70 L75 70 C65 70 65 75 65 80 C65 85 65 90 75 90 L105 90 C115 90 115 95 115 100 C115 105 115 110 105 110 L75 110 C65 110 65 105 65 105" stroke="white" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
